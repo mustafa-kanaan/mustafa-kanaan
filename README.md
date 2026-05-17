@@ -97,8 +97,8 @@ Currently interning at **DolfinED**, working hands-on with CI/CD pipelines, Kube
 
 ## 📊 GitHub Stats
 
-![Mustafa's GitHub Stats](https://github-readme-stats.vercel.app/api?username=mustafa-kanaan&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mustafa-kanaan&layout=compact&theme=tokyonight&hide_border=true)
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=mustafa-kanaan&theme=tokyonight&hide_border=true)](https://streak-stats.demolab.com)
 
 ---
 
